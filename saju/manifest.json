@@ -1,0 +1,35 @@
+{
+  "name": "정확한 사주",
+  "short_name": "정확한 사주",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#14112B",
+  "theme_color": "#14112B",
+  "description": "만세력, 궁합, 오늘의 운세 (웹 미리보기)",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
